@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "config_default",
+    "name": "default",
+    "discount_rate": 0.10,
+    "perpetual_growth_rate": 0.03,
+    "growth_rate_low": 0.05,
+    "growth_rate_mid": 0.10,
+    "growth_rate_high": 0.15,
+    "safety_margin_threshold": 0.20,
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  }
+]

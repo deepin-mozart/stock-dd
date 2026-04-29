@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "stock_600519",
+    "code": "600519",
+    "name": "贵州茅台",
+    "industry": "白酒",
+    "market": "SH",
+    "list_date": "2001-08-27",
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  },
+  {
+    "_id": "stock_000858",
+    "code": "000858",
+    "name": "五粮液",
+    "industry": "白酒",
+    "market": "SZ",
+    "list_date": "1998-04-27",
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  },
+  {
+    "_id": "stock_601318",
+    "code": "601318",
+    "name": "中国平安",
+    "industry": "保险",
+    "market": "SH",
+    "list_date": "2007-03-01",
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  },
+  {
+    "_id": "stock_000651",
+    "code": "000651",
+    "name": "格力电器",
+    "industry": "家电",
+    "market": "SZ",
+    "list_date": "1996-11-18",
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  },
+  {
+    "_id": "stock_600036",
+    "code": "600036",
+    "name": "招商银行",
+    "industry": "银行",
+    "market": "SH",
+    "list_date": "2002-04-09",
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  },
+  {
+    "_id": "stock_002415",
+    "code": "002415",
+    "name": "海康威视",
+    "industry": "电子",
+    "market": "SZ",
+    "list_date": "2010-05-28",
+    "createdAt": 1748246400000,
+    "updatedAt": 1748246400000,
+    "owner": "",
+    "createBy": "",
+    "updateBy": ""
+  }
+]

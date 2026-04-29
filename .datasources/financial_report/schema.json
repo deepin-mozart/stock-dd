@@ -1,0 +1,72 @@
+{
+  "name": "financial_report",
+  "title": "财务报表",
+  "schemas": [
+    {
+      "name": "stock_code",
+      "title": "股票代码",
+      "type": "String"
+    },
+    {
+      "name": "eps",
+      "title": "每股收益(EPS)",
+      "type": "Number"
+    },
+    {
+      "name": "roe",
+      "title": "净资产收益率(ROE)",
+      "type": "Number"
+    },
+    {
+      "name": "fcf",
+      "title": "自由现金流(亿元)",
+      "type": "Number"
+    },
+    {
+      "name": "revenue",
+      "title": "营业收入(亿元)",
+      "type": "Number"
+    },
+    {
+      "name": "net_profit",
+      "title": "净利润(亿元)",
+      "type": "Number"
+    },
+    {
+      "name": "debt_ratio",
+      "title": "资产负债率",
+      "type": "Number"
+    },
+    {
+      "name": "gross_margin",
+      "title": "毛利率",
+      "type": "Number"
+    },
+    {
+      "name": "current_price",
+      "title": "当前股价",
+      "type": "Number"
+    },
+    {
+      "name": "pe_ratio",
+      "title": "市盈率(PE)",
+      "type": "Number"
+    },
+    {
+      "name": "pb_ratio",
+      "title": "市净率(PB)",
+      "type": "Number"
+    },
+    {
+      "name": "report_date",
+      "title": "报表日期",
+      "type": "Date",
+      "format": "string"
+    },
+    {
+      "name": "report_type",
+      "title": "报表类型",
+      "type": "String"
+    }
+  ]
+}

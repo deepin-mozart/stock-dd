@@ -1,0 +1,41 @@
+{
+  "name": "valuation_config",
+  "title": "估值配置",
+  "schemas": [
+    {
+      "name": "name",
+      "title": "配置名称",
+      "type": "String"
+    },
+    {
+      "name": "discount_rate",
+      "title": "折现率",
+      "type": "Number"
+    },
+    {
+      "name": "perpetual_growth_rate",
+      "title": "永续增长率",
+      "type": "Number"
+    },
+    {
+      "name": "growth_rate_low",
+      "title": "保守增长率",
+      "type": "Number"
+    },
+    {
+      "name": "growth_rate_mid",
+      "title": "中值增长率",
+      "type": "Number"
+    },
+    {
+      "name": "growth_rate_high",
+      "title": "乐观增长率",
+      "type": "Number"
+    },
+    {
+      "name": "safety_margin_threshold",
+      "title": "安全边际阈值",
+      "type": "Number"
+    }
+  ]
+}

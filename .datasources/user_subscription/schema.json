@@ -1,0 +1,40 @@
+{
+  "name": "user_subscription",
+  "title": "用户订阅",
+  "schemas": [
+    {
+      "name": "user_id",
+      "title": "用户ID",
+      "type": "String"
+    },
+    {
+      "name": "openid",
+      "title": "微信OpenID",
+      "type": "String"
+    },
+    {
+      "name": "member_status",
+      "title": "会员状态",
+      "type": "String"
+    },
+    {
+      "name": "trial_end_date",
+      "title": "试用期截止时间",
+      "type": "DateTime",
+      "format": "timestamp-ms"
+    },
+    {
+      "name": "plan_type",
+      "title": "套餐类型",
+      "type": "String"
+    },
+    {
+      "name": "subscribed_stocks",
+      "title": "关注的股票代码",
+      "type": "Array",
+      "items": {
+        "type": "String"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "stock_base",
+  "title": "股票基础信息",
+  "schemas": [
+    {
+      "name": "code",
+      "title": "股票代码",
+      "type": "String"
+    },
+    {
+      "name": "name",
+      "title": "股票名称",
+      "type": "String"
+    },
+    {
+      "name": "industry",
+      "title": "所属行业",
+      "type": "String"
+    },
+    {
+      "name": "market",
+      "title": "上市市场",
+      "type": "String"
+    },
+    {
+      "name": "list_date",
+      "title": "上市日期",
+      "type": "Date",
+      "format": "string"
+    }
+  ]
+}
